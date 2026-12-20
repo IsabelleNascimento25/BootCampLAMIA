@@ -15,4 +15,10 @@ print('Bem vindo!')
 # import operadores.atribuição_aula1
 # import operadores.logicos_aula1
 # import operadores.ternario_aula1
-import BootCamp_LAMIA.Python.pratica.ex2_aula1
+# import BootCamp_LAMIA.Python.pratica.ex2_aula1
+# # import BootCampLAMIA.Python.pratica.ex3_aula1
+# import ex3.resumo_aula2 
+try:
+    from .docinho_aula2 import docinho   # rodando pelo main.py
+except ImportError:
+    from docinho_aula2 import docinho    # rodando o arquivo direto
